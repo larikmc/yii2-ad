@@ -29,7 +29,21 @@
             "larikmc\\ad\\": "src/"
         }
     },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        }
+    ],
+    "config": {
+        "allow-plugins": {
+            "yiisoft/yii2-composer": true
+        }
+    },
     "extra": {
         "bootstrap": "larikmc\\ad\\Bootstrap"
+    },
+    "scripts": {
+        "test": "@php tests/bootstrap.php"
     }
 }
